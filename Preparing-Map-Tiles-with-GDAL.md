@@ -1,5 +1,5 @@
 #### Installing GDAL on OSX
-`brew install gdal`
+`brew install gdal`  
 `pip install --global-option=build_ext --global-option="-L/usr/local/include/gdal/" 'gdal==1.9.1'`
 
 #### Creating map tiles with GDAL
